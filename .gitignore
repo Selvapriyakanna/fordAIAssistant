@@ -1,0 +1,20 @@
+# Compiled class files
+**/target/
+
+# Maven wrapper
+.mvn/
+.mvnw
+.mvnw.cmd
+
+# IDEA
+.idea/
+.iml
+
+# Eclipse
+.classpath
+.project
+.settings/
+
+# OS files
+Thumbs.db
+.DS_Store
